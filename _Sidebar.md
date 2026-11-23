@@ -1,0 +1,6 @@
+- [Главная](https://github.com/kziborova/Programmnaya_Inzheneriya/wiki/Home)
+- [Начало работы](https://github.com/kziborova/Programmnaya_Inzheneriya/wiki/Начало-работы)
+- [Окружение разработки](https://github.com/kziborova/Programmnaya_Inzheneriya/wiki/Окружение-разработки)
+- [Команда](https://github.com/kziborova/Programmnaya_Inzheneriya/wiki/Команда)
+- [Январь](https://github.com/kziborova/Programmnaya_Inzheneriya/wiki/Январь)
+- [Февраль](https://github.com/kziborova/Programmnaya_Inzheneriya/wiki/Февраль)
